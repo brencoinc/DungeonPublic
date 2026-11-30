@@ -6,13 +6,7 @@ what to do with doors? Require strength > x ?
 documentation: searchable items need to be stored as I${upc} so the item info can be looked up then  passed off to the [itemhandle] as ARG1^ARG2
 
 
--i broke item finding via movement. Fix that, -then fix search to match _that_
-
-?Pull row ID from room table, use that for "cleared rooms", save space in table. not sure if that matters memory wise
-
 Put a check in the Random Encounter to drop keys at a higher rate (or mandatorily)  if you dont' have any
-
---add nuke code to payphone version to delete user data
 
 no space between "you hit" and "the monster hits/misses"
 need point explainer post battle
