@@ -1,0 +1,23 @@
+Add a "hardcore" mode?
+add random search based on luck or only preset things?
+--add secret room check-- keep that simple,  you can stumble into a room but search is its own thing
+what to do with doors? Require strength > x ?
+
+documentation: searchable items need to be stored as I${upc} so the item info can be looked up then  passed off to the [itemhandle] as ARG1^ARG2
+
+
+-i broke item finding via movement. Fix that, -then fix search to match _that_
+
+?Pull row ID from room table, use that for "cleared rooms", save space in table. not sure if that matters memory wise
+
+Put a check in the Random Encounter to drop keys at a higher rate (or mandatorily)  if you dont' have any
+
+--add nuke code to payphone version to delete user data
+
+no space between "you hit" and "the monster hits/misses"
+need point explainer post battle
+
+item handle doesn't save item in inventory, it uses it. Maybe reconsider the wording (press 1 to keep this item) to say "use"?
+
+add sound effect for a monster attack (maybe a generic roar, something small, something squishy) and user attack (sword tang?)
+
