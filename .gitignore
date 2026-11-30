@@ -1,5 +1,4 @@
 # ignore SIP conf with passswords#
-dungeon_sip.conf
+#dungeon_sip.conf
 sounds
-notes
 db_backup_1-28-25.sql
